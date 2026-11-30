@@ -1,7 +1,7 @@
 {
   "about": {
     "paragraphs_html": [
-      "I am a <span class=\"mark mark-blue\">Human Factors researcher</span> and Ph.D. student in Industrial and Operations Engineering at the {{umich_blue}}, where I work as a Graduate Research Assistant in the {{ihub_blue}} and am advised by <a class=\"mark mark-blue\" href=\"https://ioe.engin.umich.edu/people/manhua-wang/\">Dr. Manhua Wang</a>."
+      "I am a <span class=\"mark mark-blue\">Human Factors researcher</span> and PhD candidate in Industrial and Operations Engineering at the {{umich_blue}}, where I work as a Graduate Research Assistant in the {{ihub_blue}} and am advised by <a class=\"mark mark-blue\" href=\"https://ioe.engin.umich.edu/people/manhua-wang/\">Dr. Manhua Wang</a>."
     ],
     "research_interests_html": [
       "<span class=\"mark mark-gold\">Human behavior modeling</span> grounded in human factors theories and frameworks.",
@@ -308,6 +308,6 @@
     }
   ],
   "footer": {
-    "cv_updated_label": "October 2026"
+    "cv_updated_label": "November 2026"
   }
 }

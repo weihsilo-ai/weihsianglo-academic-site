@@ -316,7 +316,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn('<link rel="stylesheet" href="styles.css?v=20261027-consistency">', document)
         self.assertIn('<script src="script.js?v=20261027-consistency"></script>', document)
         self.assertIn("<dt>Role</dt>", document)
-        self.assertIn("<dd>Ph.D. student</dd>", document)
+        self.assertIn("<dd>PhD candidate</dd>", document)
         self.assertNotIn("<dt>Base</dt>", document)
         self.assertRegex(style_sheet, r"\.contact-list dd a\s*\{[^}]*text-decoration:\s*underline;[^}]*text-underline-offset:\s*3px;")
         self.assertRegex(style_sheet, r"\.contact-list dd a:hover,[^}]*text-decoration-color:\s*var\(--accent-strong\);[^}]*text-decoration-thickness:\s*2px;")
@@ -392,7 +392,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn('class="publication-detail"', document)
         self.assertIn("publication.citation_details", client_script)
         self.assertNotIn('"year": 0', (root / "data" / "publications.json").read_text(encoding="utf-8"))
-        self.assertIn("CV updated October 2026", document)
+        self.assertIn("CV updated November 2026", document)
         self.assertIn('"https://orcid.org/0009-0005-5328-382X"', document)
 
     def test_production_navigation_uses_requested_order(self):
