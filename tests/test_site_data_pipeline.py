@@ -502,10 +502,13 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn("THEA - 1118 Visual Identity Design", document)
         self.assertIn("<h3>Service</h3>", experience_section)
         self.assertIn("<h3>Journal Reviewer</h3>", experience_section)
-        self.assertRegex(
-            experience_section,
-            r"<time>2024</time>\s*<div>\s*<h3>Journal Reviewer</h3>",
-        )
+        reviewer_entry = experience_section.split("<h3>Journal Reviewer</h3>", 1)[1].split("</article>", 1)[0]
+        for journal in (
+            "Transportation: Planning - Policy - Research - Practice</em> (2024)",
+            "International Journal of Human-Computer Interaction",
+            "Traffic Injury Prevention",
+        ):
+            self.assertIn(journal, reviewer_entry)
         self.assertNotIn("<time>2024-Present</time>", experience_section)
         self.assertIn("Transportation: Planning - Policy - Research - Practice", experience_section)
         self.assertIn("<h3>Conference Proceedings Reviewer</h3>", experience_section)
@@ -518,13 +521,13 @@ class SiteDataPipelineTests(unittest.TestCase):
         )
         service_section = experience_section.split("<h3>Service</h3>", 1)[1]
         self.assertEqual(
-            re.findall(r"<time>([^<]+)</time>\s*<div>\s*<h3>([^<]+)</h3>", service_section),
+            re.findall(r"<time>([^<]*)</time>\s*<div>\s*<h3>([^<]+)</h3>", service_section),
             [
                 ("2023-Present", "Conference Proceedings Reviewer"),
                 ("2026", "Student Volunteer"),
-                ("2024", "Journal Reviewer"),
                 ("2024", "Conference Session Co-Chair"),
                 ("2024", "Student Volunteer"),
+                ("", "Journal Reviewer"),
             ],
         )
         home_section = document.split('id="about"', 1)[1].split('id="experience"', 1)[0]
