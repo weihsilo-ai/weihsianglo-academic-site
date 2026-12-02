@@ -67,13 +67,13 @@
   ],
   "service": [
     {
-      "period": "",
+      "period": "Present",
       "title": "Journal Reviewer",
       "pinned": true,
       "description_html": "<em>Transportation: Planning – Policy – Research – Practice</em> (Springer Nature)<br><em>International Journal of Human-Computer Interaction</em> (Taylor &amp; Francis)<br><em>Traffic Injury Prevention</em> (Taylor &amp; Francis)"
     },
     {
-      "period": "2023–Present",
+      "period": "Present",
       "title": "Conference Proceedings Reviewer",
       "description_html": "Human Factors and Ergonomics Society Annual Meeting (ASPIRE); IEEE International Conference on Human-Machine Systems (IEEE ICHMS); International ACM Conference on Automotive User Interfaces (AutomotiveUI); IEEE Intelligent Vehicles Symposium (IEEE IV 2024)."
     },
