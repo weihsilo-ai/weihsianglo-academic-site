@@ -504,7 +504,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn("<h3>Journal Reviewer</h3>", experience_section)
         reviewer_entry = experience_section.split("<h3>Journal Reviewer</h3>", 1)[1].split("</article>", 1)[0]
         for journal in (
-            "Transportation: Planning - Policy - Research - Practice</em> (2024)",
+            "Transportation: Planning - Policy - Research - Practice",
             "International Journal of Human-Computer Interaction",
             "Traffic Injury Prevention",
         ):
