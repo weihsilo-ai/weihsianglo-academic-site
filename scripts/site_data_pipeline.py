@@ -415,7 +415,9 @@ def render_experience(profile: dict[str, Any]) -> str:
             )
         )
     service_articles = []
-    for item in newest_first(profile.get("service", []), "period"):
+    ordered_service = newest_first(profile.get("service", []), "period")
+    ordered_service.sort(key=lambda item: not item.get("pinned", False))
+    for item in ordered_service:
         service_articles.append(
             "\n".join(
                 (

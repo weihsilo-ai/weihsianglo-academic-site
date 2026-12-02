@@ -523,11 +523,11 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertEqual(
             re.findall(r"<time>([^<]*)</time>\s*<div>\s*<h3>([^<]+)</h3>", service_section),
             [
+                ("", "Journal Reviewer"),
                 ("2023-Present", "Conference Proceedings Reviewer"),
                 ("2026", "Student Volunteer"),
                 ("2024", "Conference Session Co-Chair"),
                 ("2024", "Student Volunteer"),
-                ("", "Journal Reviewer"),
             ],
         )
         home_section = document.split('id="about"', 1)[1].split('id="experience"', 1)[0]
