@@ -399,6 +399,8 @@ def render_experience(profile: dict[str, Any]) -> str:
         institution = ", ".join(
             value for value in (item.get("institution"), item.get("location")) if value
         )
+        lecturer = item.get("lecturer")
+        lecturer_detail = f" · Lecturer: {escape(lecturer)}" if lecturer else ""
         teaching_articles.append(
             "\n".join(
                 (
@@ -406,7 +408,7 @@ def render_experience(profile: dict[str, Any]) -> str:
                     f"    <time>{escape(item.get('period'))}</time>",
                     "    <div>",
                     f"      <h3>{escape(item.get('role'))} · {escape(item.get('course'))}</h3>",
-                    f"      <p><strong>{escape(institution)}</strong> · Lecturer: {escape(item.get('lecturer'))}</p>",
+                    f"      <p><strong>{escape(institution)}</strong>{lecturer_detail}</p>",
                     "    </div>",
                     "  </article>",
                 )

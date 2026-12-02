@@ -41,11 +41,18 @@
   ],
   "teaching_experience": [
     {
+      "period": "Winter 2027",
+      "institution": "University of Michigan",
+      "location": "Ann Arbor, MI",
+      "role": "[GSI] Graduate Student Instructor",
+      "course": "Human Factors and Ergonomics (IOE 333)"
+    },
+    {
       "period": "Winter 2026",
       "institution": "University of Michigan",
       "location": "Ann Arbor, MI",
       "role": "[GSI] Graduate Student Instructor",
-      "course": "IOE - 333 Human Factors Ergo",
+      "course": "Human Factors and Ergonomics (IOE 333)",
       "lecturer": "Manhua Wang, Ph.D."
     },
     {

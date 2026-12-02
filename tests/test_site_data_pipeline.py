@@ -47,7 +47,7 @@ class SiteDataPipelineTests(unittest.TestCase):
                     "institution": "University of Michigan",
                     "location": "Ann Arbor, MI",
                     "role": "[GSI] Graduate Student Instructor",
-                    "course": "IOE - 333 Human Factors Ergo",
+                    "course": "Human Factors and Ergonomics (IOE 333)",
                     "lecturer": "Manhua Wang, Ph.D.",
                 }
             ],
@@ -214,7 +214,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn('<div class="presentation-group-heading"><h3>Research Experience</h3></div>', rendered)
         self.assertIn('<div class="presentation-group-heading"><h3>Teaching Experience</h3></div>', rendered)
         self.assertNotIn("subsection-title", rendered)
-        self.assertIn("IOE - 333 Human Factors Ergo", rendered)
+        self.assertIn("Human Factors and Ergonomics (IOE 333)", rendered)
         self.assertIn('class="presentation-card record-card"', rendered)
         self.assertIn('class="award-tile record-card" data-pinned="false"', rendered)
         self.assertIn('class="paper-card record-card', rendered)
@@ -480,7 +480,8 @@ class SiteDataPipelineTests(unittest.TestCase):
         )
         self.assertIn("by A. Chu, Wei-Hsiang Lo, and Gaojian Huang.", award_section)
         self.assertIn("Teaching Experience", document)
-        self.assertIn("IOE - 333 Human Factors Ergo", document)
+        self.assertEqual(document.count("Human Factors and Ergonomics (IOE 333)"), 2)
+        self.assertLess(document.index("<time>Winter 2027</time>"), document.index("<time>Winter 2026</time>"))
         experience_section = document.split("<!-- site-data:experience:start -->", 1)[1].split(
             "<!-- site-data:experience:end -->", 1
         )[0]
