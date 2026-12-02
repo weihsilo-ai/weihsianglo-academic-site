@@ -203,6 +203,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertLess(featured_section.index("New Paper"), featured_section.index("Older Paper"))
         self.assertLess(featured_section.index("Older Paper"), featured_section.index("Third Paper"))
         self.assertIn('<p class="featured-authors"><strong>WH Lo</strong>, A. Author</p>', featured_section)
+        self.assertIn('<p class="authors"><strong>WH Lo</strong>, A. Author</p>', rendered)
         self.assertEqual(rendered.count('class="featured-section-title"'), 1)
         self.assertEqual(rendered.count(">Featured Paper</h3>"), 1)
         self.assertIn("Older Paper", rendered)
@@ -314,7 +315,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn('<html lang="en" data-theme="light">', document)
         self.assertIn('localStorage.getItem("site-theme") === "dark"', document)
         self.assertIn('<link rel="stylesheet" href="styles.css?v=20261027-consistency">', document)
-        self.assertIn('<script src="script.js?v=20261027-consistency"></script>', document)
+        self.assertIn('<script src="script.js?v=20261202-publication-authors"></script>', document)
         self.assertIn("<dt>Role</dt>", document)
         self.assertIn("<dd>PhD candidate</dd>", document)
         self.assertNotIn("<dt>Base</dt>", document)
@@ -380,7 +381,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn("querySelectorAll('[data-scholar-field=\"' + field + '\"]')", client_script)
         self.assertIn('tabindex="0" aria-label="', client_script)
         self.assertNotIn("--umich-maize: #765700;", style_sheet)
-        self.assertIn("renderFeaturedAuthors(publication)", client_script)
+        self.assertIn("renderPublicationAuthors(publication)", client_script)
         self.assertIn("openLinksInNewTabs();", client_script)
         self.assertIn('a[href]:not([href^="#"]):not([href^="mailto:"])', client_script)
         self.assertIn('link.setAttribute("target", "_blank")', client_script)
@@ -656,7 +657,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         profile = json.loads((root / "data/site-profile.json").read_text())
         cv = (root / "cv-source/main.tex").read_text()
         for publication in MODULE.featured_publications(data):
-            self.assertEqual(MODULE.render_featured_authors(publication), publication["authors_html"])
+            self.assertEqual(MODULE.render_publication_authors(publication), publication["authors_html"])
         groups = profile["presentations"]
         presentations = [item for group in groups for item in group["items"]]
         self.assertEqual(len(presentations), 18)

@@ -43,7 +43,7 @@
       .replace(/'/g, "&#39;");
   }
 
-  function renderFeaturedAuthors(publication) {
+  function renderPublicationAuthors(publication) {
     if (publication.authors_html) return normalizeDashes(publication.authors_html);
     return escapeHtml(publication.authors || "").replace(/\bWH Lo\b/g, "<strong>WH Lo</strong>").replace(/\bWei-Hsiang Lo\b/g, "<strong>Wei-Hsiang Lo</strong>");
   }
@@ -198,9 +198,7 @@
 
   function renderPaperCard(publication, label) {
     var hasVisual = Boolean(publication.visual);
-    var authorsMarkup = publication.authors_html
-      ? normalizeDashes(publication.authors_html)
-      : escapeHtml(publication.authors || "");
+    var authorsMarkup = renderPublicationAuthors(publication);
     var summaryMarkup = normalizeDashes(publication.summary_html || "");
     var detailCopy = summaryMarkup ? "<p>" + summaryMarkup + "</p>" : "";
     var linksMarkup = renderLinks(visiblePublicationLinks(publication));
@@ -341,7 +339,7 @@
     root.innerHTML = featuredPublications(data)
       .map(function (publication) {
         var scholarUrl = publication.scholar_url || "#research";
-        var authorsMarkup = renderFeaturedAuthors(publication);
+        var authorsMarkup = renderPublicationAuthors(publication);
         var awardMarkup = publication.award ? '<strong class="presentation-note">' + escapeHtml(publication.award) + "</strong>" : "";
         var titlePrefix = publication.award ? "🏆 " : "";
         var meta = publication.venue_line || [publication.venue, publication.year].filter(Boolean).join(" · ");

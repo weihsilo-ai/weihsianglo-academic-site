@@ -317,10 +317,14 @@ def render_featured_links(publication: dict[str, Any]) -> str:
     return '<div class="featured-links">' + "".join(rendered) + "</div>"
 
 
-def render_featured_authors(publication: dict[str, Any]) -> str:
+def render_publication_authors(publication: dict[str, Any]) -> str:
     if publication.get("authors_html"):
         return expand_rich_html(publication["authors_html"])
-    return escape(publication.get("authors")).replace("WH Lo", "<strong>WH Lo</strong>").replace("Wei-Hsiang Lo", "<strong>Wei-Hsiang Lo</strong>")
+    return re.sub(
+        r"\b(?:WH Lo|Wei-Hsiang Lo)\b",
+        r"<strong>\g<0></strong>",
+        escape(publication.get("authors")),
+    )
 
 
 def render_featured_paper(publications: dict[str, Any]) -> str:
@@ -345,7 +349,7 @@ def render_featured_paper(publications: dict[str, Any]) -> str:
         else:
             meta_markup = escape(meta)
         scholar_url = publication.get("scholar_url") or "#research"
-        authors = render_featured_authors(publication)
+        authors = render_publication_authors(publication)
         award = f'<strong class="presentation-note">{escape(publication["award"])}</strong>' if publication.get("award") else ""
         title_prefix = "🏆 " if publication.get("award") else ""
         cards.append(
@@ -527,7 +531,7 @@ def render_links(links: list[dict[str, Any]] | None) -> str:
 
 def render_paper_card(publication: dict[str, Any], publication_label: str) -> str:
     has_visual = bool(publication.get("visual"))
-    authors = publication.get("authors_html") or escape(publication.get("authors"))
+    authors = render_publication_authors(publication)
     details = ""
     if publication.get("summary_html"):
         details += f"<p>{publication['summary_html']}</p>"
