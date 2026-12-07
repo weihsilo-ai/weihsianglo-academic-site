@@ -420,7 +420,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn("Presented by Jincheng Ye", presentation_section)
         self.assertIn("Presented by Gaojian Huang", presentation_section)
         self.assertIn("Co-presenter: Aries Chu", presentation_section)
-        self.assertEqual(document.count('class="award-tile record-card"'), 6)
+        self.assertEqual(document.count('class="award-tile record-card"'), 7)
         award_section = document.split('id="notes"', 1)[1].split("</section>", 1)[0]
         first_award = award_section.split('class="award-tile record-card"', 1)[1].split("</article>", 1)[0]
         self.assertIn('data-pinned="true"', first_award)
@@ -428,6 +428,10 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn("<h3>Best Work in Progress - AutomotiveUI 2026</h3>", first_award)
         self.assertIn('href="https://lnkd.in/e_ExkqBx"', first_award)
         self.assertIn("Using Physiological Signals to Diagnose Driver Situation Awareness Deficits", first_award)
+        self.assertRegex(
+            award_section,
+            r"<time>2026-2027</time>\s*<h3>Master’s/Precandidate Rackham Graduate Student Research Grant - University of Michigan</h3>",
+        )
         self.assertIn("<time>2025-2027</time>", award_section)
         self.assertIn("<h3>Rackham Conference Travel Grant - University of Michigan</h3>", award_section)
         self.assertIn(
@@ -439,7 +443,7 @@ class SiteDataPipelineTests(unittest.TestCase):
             "<h3>SJSU Research and Innovation Student RSCA Fellowship - San José State University</h3>",
             award_section,
         )
-        self.assertEqual(award_section.count("<p>"), 6)
+        self.assertEqual(award_section.count("<p>"), 7)
         self.assertIn(
             "Rackham Graduate School provides travel support for Wei-Hsiang Lo to present research",
             award_section,
