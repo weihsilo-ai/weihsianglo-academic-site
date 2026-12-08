@@ -315,7 +315,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn('<html lang="en" data-theme="light">', document)
         self.assertIn('localStorage.getItem("site-theme") === "dark"', document)
         self.assertIn('<link rel="stylesheet" href="styles.css?v=20261027-consistency">', document)
-        self.assertIn('<script src="script.js?v=20261202-publication-authors"></script>', document)
+        self.assertIn('<script src="script.js?v=20261208-publication-years"></script>', document)
         self.assertIn("<dt>Role</dt>", document)
         self.assertIn("<dd>PhD candidate</dd>", document)
         self.assertNotIn("<dt>Base</dt>", document)
@@ -548,6 +548,11 @@ class SiteDataPipelineTests(unittest.TestCase):
                 f"[{label_prefixes[category]}{index}]" for index in range(1, category_count + 1)
             )
         self.assertEqual(re.findall(r'data-publication-label="([^"]+)"', document), expected_labels)
+        first_journal = document.split('data-publication-label="[J1]"', 1)[1].split("</article>", 1)[0]
+        self.assertIn("Advisor, Co-pilot, or Guardian?", first_journal)
+        self.assertIn('<div class="meta-line"><span>Expected 2027</span>', first_journal)
+        self.assertIn("Accepted October 27, 2026", first_journal)
+        self.assertIn("Expected publication January 30, 2027", first_journal)
         featured_section = document.split('class="featured-papers-section"', 1)[1].split("</section>", 1)[0]
         self.assertEqual(featured_section.count('class="featured-meta-row"'), 4)
         first_featured_card = featured_section.split("<article", 1)[1].split("</article>", 1)[0]
@@ -693,7 +698,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertEqual(sections[start:start + len(expected_sections)], expected_sections)
         self.assertNotIn(r"\textbf{\textit{International Journal", cv_source)
         self.assertNotIn("0(0)", cv_source)
-        self.assertIn("{[J1]} \\textbf{Lo, W. H.}, Lee, J.", cv_source)
+        self.assertIn("{[J1]} \\textbf{Lo, W. H.}, Xie, J.", cv_source)
         self.assertIn("{[C1]} \\textbf{Lo, W. H.}, Ye, J., \\& Wang, M. (2026)", cv_source)
         self.assertIn("{[P1]} Chu, A., \\textbf{Lo, W. H.}, \\& Huang, G. (2026)", cv_source)
         self.assertIn("{[T3]} Meda, P.", cv_source)

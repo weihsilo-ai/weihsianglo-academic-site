@@ -18,12 +18,13 @@
       "venue_line": "Journal of Safety Research · In press · Accepted October 27, 2026 · Expected publication January 30, 2027 · Volume, issue, pages/article number, and DOI pending",
       "citation_details": "In press · Accepted October 27, 2026 · Expected publication January 30, 2027 · Volume, issue, pages/article number, and DOI pending",
       "year": null,
+      "expected_year": 2027,
       "citations": null,
       "category": "journal",
       "status": "accepted",
       "accepted_date": "2026-10-27",
       "links": [],
-      "sort_priority": 4
+      "sort_priority": 0
     }
   ],
   "items": {

@@ -70,6 +70,37 @@
   ],
   "publications": [
     {
+      "slug": "advisor-co-pilot-or-guardian-ai-role-framing-and-human-decision-behavior-in-automated-vehicle-takeovers",
+      "scholar_id": "3fE2CSJIrl8C",
+      "title": "Advisor, Co-pilot, or Guardian? AI Role Framing and Human Decision Behavior in Automated Vehicle Takeovers",
+      "authors": "Lo, W. H., Xie, J., & Huang, G.",
+      "authors_html": "<strong>Lo, W. H.</strong>, Xie, J., &amp; Huang, G.",
+      "venue": "Journal of Safety Research",
+      "venue_line": "Journal of Safety Research · In press · Accepted October 27, 2026 · Expected publication January 30, 2027 · Volume, issue, pages/article number, and DOI pending",
+      "citation_details": "In press · Accepted October 27, 2026 · Expected publication January 30, 2027 · Volume, issue, pages/article number, and DOI pending",
+      "year": null,
+      "citations": 0,
+      "category": "journal",
+      "summary_html": "",
+      "tags": [],
+      "links": [
+        {
+          "label": "Scholar",
+          "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:3fE2CSJIrl8C"
+        }
+      ],
+      "visual": null,
+      "visual_alt": "Visual preview for advisor, co-pilot, or guardian? ai role framing and human decision behavior in automated vehicle takeovers",
+      "featured": false,
+      "award": "",
+      "sort_priority": 0,
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:3fE2CSJIrl8C",
+      "source_title": "Advisor, Co-pilot, or Guardian? AI Role Framing and Human Decision Behavior in Automated Vehicle Takeovers",
+      "source_authors": "WH Lo, J Xie, G Huang",
+      "source_venue_line": "arXiv preprint arXiv:2610.37892 , 2026",
+      "expected_year": 2027
+    },
+    {
       "slug": "shared-control-in-micro-mobility-effects-of-rider-skill-and-automation-levels-on-subjective-well-being-in-e-scooter-use",
       "scholar_id": "UeHWp8X0CEIC",
       "title": "Shared Control in Micro-Mobility: Effects of Rider Skill and Automation Levels on Subjective Well-Being in E-Scooter Use",
@@ -185,36 +216,6 @@
       "source_title": "Vibration Patterns That Persuade: A National Survey of Driver Preferences for Wrist-Worn Vibrotactile Displays in Automated Vehicle Takeover",
       "source_authors": "WH Lo, G Huang",
       "source_venue_line": "International Journal of Human–Computer Interaction, 1-21 , 2025"
-    },
-    {
-      "slug": "advisor-co-pilot-or-guardian-ai-role-framing-and-human-decision-behavior-in-automated-vehicle-takeovers",
-      "scholar_id": "3fE2CSJIrl8C",
-      "title": "Advisor, Co-pilot, or Guardian? AI Role Framing and Human Decision Behavior in Automated Vehicle Takeovers",
-      "authors": "Lo, W. H., Xie, J., & Huang, G.",
-      "authors_html": "<strong>Lo, W. H.</strong>, Xie, J., &amp; Huang, G.",
-      "venue": "Journal of Safety Research",
-      "venue_line": "Journal of Safety Research · In press · Accepted October 27, 2026 · Expected publication January 30, 2027 · Volume, issue, pages/article number, and DOI pending",
-      "citation_details": "In press · Accepted October 27, 2026 · Expected publication January 30, 2027 · Volume, issue, pages/article number, and DOI pending",
-      "year": null,
-      "citations": 0,
-      "category": "journal",
-      "summary_html": "",
-      "tags": [],
-      "links": [
-        {
-          "label": "Scholar",
-          "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:3fE2CSJIrl8C"
-        }
-      ],
-      "visual": null,
-      "visual_alt": "Visual preview for advisor, co-pilot, or guardian? ai role framing and human decision behavior in automated vehicle takeovers",
-      "featured": false,
-      "award": "",
-      "sort_priority": 4,
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:3fE2CSJIrl8C",
-      "source_title": "Advisor, Co-pilot, or Guardian? AI Role Framing and Human Decision Behavior in Automated Vehicle Takeovers",
-      "source_authors": "WH Lo, J Xie, G Huang",
-      "source_venue_line": "arXiv preprint arXiv:2610.37892 , 2026"
     },
     {
       "slug": "what-drivers-know-and-think-they-know-during-takeover-effects-of-spatial-risk-temporal-risk-and-ndrt-on-situation-awareness",

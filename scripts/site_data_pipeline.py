@@ -109,7 +109,19 @@ def date_sort_key(value: Any) -> tuple[int, int]:
 
 
 def newest_first(items: list[dict[str, Any]], field: str) -> list[dict[str, Any]]:
-    return sorted(items, key=lambda item: tuple(-part for part in date_sort_key(item.get(field))))
+    def sort_date(item: dict[str, Any]) -> tuple[int, int]:
+        value = item.get(field)
+        if field == "year" and not value:
+            value = item.get("expected_year")
+        return date_sort_key(value)
+
+    return sorted(items, key=sort_date, reverse=True)
+
+
+def publication_year_label(publication: dict[str, Any]) -> str:
+    if publication.get("year"):
+        return str(publication["year"])
+    return f"Expected {publication['expected_year']}" if publication.get("expected_year") else ""
 
 
 def normalize_dashes(value: Any) -> str:
@@ -338,7 +350,7 @@ def render_featured_paper(publications: dict[str, Any]) -> str:
         category_prefixes = {"journal": "J", "conference": "C", "preprint": "P", "report": "T"}
         label = f"[{category_prefixes.get(category, str(category)[:1].upper())}{category_publications.index(publication) + 1}]"
         meta = publication.get("venue_line") or " · ".join(
-            str(value) for value in (publication.get("venue"), publication.get("year")) if value
+            str(value) for value in (publication.get("venue"), publication_year_label(publication)) if value
         )
         venue = publication.get("venue") or ""
         journal_name = venue
@@ -546,8 +558,9 @@ def render_paper_card(publication: dict[str, Any], publication_label: str) -> st
     ]
     actions = render_links(visible_links)
     meta = ""
-    if publication.get("year"):
-        meta += f"<span>{escape(publication['year'])}</span>"
+    year_label = publication_year_label(publication)
+    if year_label:
+        meta += f"<span>{escape(year_label)}</span>"
     if publication.get("venue"):
         venue_tag = "em"
         venue_class = "publication-venue journal-venue"

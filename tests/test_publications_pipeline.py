@@ -135,11 +135,13 @@ class PublicationsPipelineTests(unittest.TestCase):
         journal = {
             "slug": "accepted-paper", "title": "Accepted Paper", "venue": "Test Journal",
             "venue_line": "Test Journal · In press", "year": None, "status": "accepted",
+            "expected_year": 2027,
             "category": "journal", "citation_details": "Expected publication January 30, 2027",
         }
         merged = MODULE.merge_publications([preprint], {"manual_publications": [journal]}, "test")
         entry, = merged["publications"]
         self.assertIsNone(entry["year"])
+        self.assertEqual(entry["expected_year"], 2027)
         self.assertEqual(entry["venue"], journal["venue"])
         self.assertEqual(entry["venue_line"], journal["venue_line"])
         self.assertEqual(entry["citation_details"], journal["citation_details"])

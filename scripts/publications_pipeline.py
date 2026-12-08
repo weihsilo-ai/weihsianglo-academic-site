@@ -578,6 +578,8 @@ def merge_publications(
             "source_authors": publication.get("authors", ""),
             "source_venue_line": publication.get("venue_line", ""),
         }
+        if not year and override.get("expected_year"):
+            merged["expected_year"] = override["expected_year"]
         merged_publications.append(merged)
 
     indexed_count = len(merged_publications)

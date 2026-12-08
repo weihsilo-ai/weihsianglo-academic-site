@@ -48,13 +48,20 @@
     return escapeHtml(publication.authors || "").replace(/\bWH Lo\b/g, "<strong>WH Lo</strong>").replace(/\bWei-Hsiang Lo\b/g, "<strong>Wei-Hsiang Lo</strong>");
   }
 
+  function publicationYearLabel(publication) {
+    if (publication.year) return String(publication.year);
+    return publication.expected_year ? "Expected " + publication.expected_year : "";
+  }
+
   function newestFirst(items) {
     return (items || [])
       .map(function (item, index) {
         return { item: item, index: index };
       })
       .sort(function (left, right) {
-        return (Number(right.item.year) || 0) - (Number(left.item.year) || 0) || left.index - right.index;
+        var leftYear = Number(left.item.year || left.item.expected_year) || 0;
+        var rightYear = Number(right.item.year || right.item.expected_year) || 0;
+        return rightYear - leftYear || left.index - right.index;
       })
       .map(function (entry) {
         return entry.item;
@@ -202,8 +209,9 @@
     var summaryMarkup = normalizeDashes(publication.summary_html || "");
     var detailCopy = summaryMarkup ? "<p>" + summaryMarkup + "</p>" : "";
     var linksMarkup = renderLinks(visiblePublicationLinks(publication));
+    var yearLabel = publicationYearLabel(publication);
     var metaLine = [
-      publication.year ? "<span>" + escapeHtml(publication.year) + "</span>" : "",
+      yearLabel ? "<span>" + escapeHtml(yearLabel) + "</span>" : "",
       publication.venue
         ? '<em class="publication-venue journal-venue">' + escapeHtml(publication.venue) + "</em>"
         : "",
@@ -342,7 +350,7 @@
         var authorsMarkup = renderPublicationAuthors(publication);
         var awardMarkup = publication.award ? '<strong class="presentation-note">' + escapeHtml(publication.award) + "</strong>" : "";
         var titlePrefix = publication.award ? "🏆 " : "";
-        var meta = publication.venue_line || [publication.venue, publication.year].filter(Boolean).join(" · ");
+        var meta = publication.venue_line || [publication.venue, publicationYearLabel(publication)].filter(Boolean).join(" · ");
         var venue = publication.venue || "";
         var journalName = venue;
         var hfesJournalTitle = "Proceedings of the Human Factors and Ergonomics Society Annual Meeting";
