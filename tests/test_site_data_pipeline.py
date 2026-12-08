@@ -681,9 +681,16 @@ class SiteDataPipelineTests(unittest.TestCase):
 
         self.assertIn(r"\textit{International Journal of Human-Computer Interaction}, 42(16), 13244--13271", cv_source)
         self.assertIn(r"Homepage: \url{https://weihsianglo-academic-site.vercel.app/}", cv_source)
-        self.assertLess(cv_source.index(r"\section*{HONORS \& AWARDS}"), cv_source.index(r"\section*{PUBLICATIONS}"))
-        self.assertLess(cv_source.index(r"\section*{PUBLICATIONS}"), cv_source.index(r"\section*{TEACHING EXPERIENCE}"))
-        self.assertLess(cv_source.index(r"\section*{TEACHING EXPERIENCE}"), cv_source.index(r"\section*{ACADEMIC PRESENTATIONS}"))
+        sections = re.findall(r"^\\section\*\{([^}]+)\}", cv_source, re.MULTILINE)
+        expected_sections = [
+            "PUBLICATIONS",
+            r"PRESENTATIONS \& INVITED TALKS",
+            "TEACHING EXPERIENCE",
+            "GRANTS, FELLOWSHIPS, AND AWARDS",
+            "PROFESSIONAL SERVICE",
+        ]
+        start = sections.index("PUBLICATIONS")
+        self.assertEqual(sections[start:start + len(expected_sections)], expected_sections)
         self.assertNotIn(r"\textbf{\textit{International Journal", cv_source)
         self.assertNotIn("0(0)", cv_source)
         self.assertIn("{[J1]} \\textbf{Lo, W. H.}, Lee, J.", cv_source)
