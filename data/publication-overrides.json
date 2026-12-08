@@ -489,12 +489,12 @@
     },
     "effects-of-ai-role-and-speech-message-design-on-takeover-requests-in-automated-driving": {
       "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
-      "venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting · 2026 · Volume, issue, and pages: TBD",
+      "venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting · Published online October 18, 2026 · Article 10711813261485988",
       "year": 2026,
       "title": "Effects of AI Role and Speech Message Design on Takeover Requests in Automated Driving",
       "authors": "Lo, W. H., Xie, J., & Huang, G.",
       "authors_html": "<strong>Lo, W. H.</strong>, Xie, J., &amp; Huang, G.",
-      "citation_details": "Volume, issue, and pages: TBD",
+      "citation_details": "Published online October 18, 2026 · Article 10711813261485988",
       "category": "conference",
       "links": [
         {
@@ -599,6 +599,40 @@
         }
       ],
       "sort_priority": 7
+    },
+    "toward-evidence-based-human-centered-ai-and-human-ai-interaction-a-cross-domain-systematic-review": {
+      "title": "Toward Evidence-Based Human-Centered AI and Human-AI Interaction: A Cross-Domain Systematic Review",
+      "authors": "Wang, X., Lo, C., Lo, W. H., Wang, M., & Huang, G.",
+      "authors_html": "Wang, X., Lo, C., <strong>Lo, W. H.</strong>, Wang, M., &amp; Huang, G.",
+      "venue": "PsyArXiv",
+      "venue_line": "PsyArXiv · Posted October 23, 2026",
+      "citation_details": "Posted October 23, 2026",
+      "year": 2026,
+      "category": "preprint",
+      "links": [
+        {
+          "label": "DOI",
+          "href": "https://doi.org/10.31234/osf.io/j9cha_v1"
+        }
+      ],
+      "sort_priority": 2
+    },
+    "design-principles-and-measurement-frameworks-for-human-centered-ai-and-human-ai-interaction-a-systematic-review": {
+      "title": "Design Principles and Measurement Frameworks for Human-Centered AI and Human-AI Interaction: A Systematic Review",
+      "authors": "Wang, X., Lo, C., Lo, W. H., Wang, M., & Huang, G.",
+      "authors_html": "Wang, X., Lo, C., <strong>Lo, W. H.</strong>, Wang, M., &amp; Huang, G.",
+      "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+      "venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting · Published online October 28, 2026 · Article 10711813261485995",
+      "citation_details": "Published online October 28, 2026 · Article 10711813261485995",
+      "year": 2026,
+      "category": "conference",
+      "links": [
+        {
+          "label": "DOI",
+          "href": "https://doi.org/10.1177/10711813261485995"
+        }
+      ],
+      "sort_priority": 10
     }
   }
 }

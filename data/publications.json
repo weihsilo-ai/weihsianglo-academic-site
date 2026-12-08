@@ -43,9 +43,9 @@
   },
   "counts": {
     "all": 28,
-    "journal": 5,
+    "journal": 4,
     "conference": 18,
-    "preprint": 2,
+    "preprint": 3,
     "report": 3
   },
   "category_order": [
@@ -215,36 +215,6 @@
       "source_title": "Advisor, Co-pilot, or Guardian? AI Role Framing and Human Decision Behavior in Automated Vehicle Takeovers",
       "source_authors": "WH Lo, J Xie, G Huang",
       "source_venue_line": "arXiv preprint arXiv:2610.37892 , 2026"
-    },
-    {
-      "slug": "toward-evidence-based-human-centered-ai-and-human-ai-interaction-a-cross-domain-systematic-review",
-      "scholar_id": "kNdYIx-mwKoC",
-      "title": "Toward Evidence-Based Human-Centered AI and Human-AI Interaction: A Cross-Domain Systematic Review",
-      "authors": "X Wang, C Lo, WH Lo, M Wang, G Huang",
-      "authors_html": "",
-      "venue": "OSF",
-      "venue_line": "OSF , 0",
-      "citation_details": "",
-      "year": 0,
-      "citations": 0,
-      "category": "journal",
-      "summary_html": "",
-      "tags": [],
-      "links": [
-        {
-          "label": "Scholar",
-          "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:kNdYIx-mwKoC"
-        }
-      ],
-      "visual": null,
-      "visual_alt": "Visual preview for toward evidence-based human-centered ai and human-ai interaction: a cross-domain systematic review",
-      "featured": false,
-      "award": "",
-      "sort_priority": 999,
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:kNdYIx-mwKoC",
-      "source_title": "Toward Evidence-Based Human-Centered AI and Human-AI Interaction: A Cross-Domain Systematic Review",
-      "source_authors": "X Wang, C Lo, WH Lo, M Wang, G Huang",
-      "source_venue_line": "OSF , 0"
     },
     {
       "slug": "what-drivers-know-and-think-they-know-during-takeover-effects-of-spatial-risk-temporal-risk-and-ndrt-on-situation-awareness",
@@ -493,8 +463,8 @@
       "authors": "Lo, W. H., Xie, J., & Huang, G.",
       "authors_html": "<strong>Lo, W. H.</strong>, Xie, J., &amp; Huang, G.",
       "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
-      "venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting · 2026 · Volume, issue, and pages: TBD",
-      "citation_details": "Volume, issue, and pages: TBD",
+      "venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting · Published online October 18, 2026 · Article 10711813261485988",
+      "citation_details": "Published online October 18, 2026 · Article 10711813261485988",
       "year": 2026,
       "citations": 0,
       "category": "conference",
@@ -514,6 +484,36 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:8k81kl-MbHgC",
       "source_title": "Effects of AI Role and Speech Message Design on Takeover Requests in Automated Driving",
       "source_authors": "WH Lo, J Xie, G Huang",
+      "source_venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting … , 0"
+    },
+    {
+      "slug": "design-principles-and-measurement-frameworks-for-human-centered-ai-and-human-ai-interaction-a-systematic-review",
+      "scholar_id": "MXK_kJrjxJIC",
+      "title": "Design Principles and Measurement Frameworks for Human-Centered AI and Human-AI Interaction: A Systematic Review",
+      "authors": "Wang, X., Lo, C., Lo, W. H., Wang, M., & Huang, G.",
+      "authors_html": "Wang, X., Lo, C., <strong>Lo, W. H.</strong>, Wang, M., &amp; Huang, G.",
+      "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+      "venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting · Published online October 28, 2026 · Article 10711813261485995",
+      "citation_details": "Published online October 28, 2026 · Article 10711813261485995",
+      "year": 2026,
+      "citations": 0,
+      "category": "conference",
+      "summary_html": "",
+      "tags": [],
+      "links": [
+        {
+          "label": "DOI",
+          "href": "https://doi.org/10.1177/10711813261485995"
+        }
+      ],
+      "visual": null,
+      "visual_alt": "Visual preview for design principles and measurement frameworks for human-centered ai and human-ai interaction: a systematic review",
+      "featured": false,
+      "award": "",
+      "sort_priority": 10,
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:MXK_kJrjxJIC",
+      "source_title": "Design Principles and Measurement Frameworks for Human-Centered AI and Human-AI Interaction: A Systematic Review",
+      "source_authors": "X Wang, C Lo, WH Lo, M Wang, G Huang",
       "source_venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting … , 0"
     },
     {
@@ -829,36 +829,6 @@
       "source_venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting 68 (1 … , 2024"
     },
     {
-      "slug": "design-principles-and-measurement-frameworks-for-human-centered-ai-and-human-ai-interaction-a-systematic-review",
-      "scholar_id": "MXK_kJrjxJIC",
-      "title": "Design Principles and Measurement Frameworks for Human-Centered AI and Human-AI Interaction: A Systematic Review",
-      "authors": "X Wang, C Lo, WH Lo, M Wang, G Huang",
-      "authors_html": "",
-      "venue": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting …",
-      "venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting … , 0",
-      "citation_details": "",
-      "year": 0,
-      "citations": 0,
-      "category": "conference",
-      "summary_html": "",
-      "tags": [],
-      "links": [
-        {
-          "label": "Scholar",
-          "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:MXK_kJrjxJIC"
-        }
-      ],
-      "visual": null,
-      "visual_alt": "Visual preview for design principles and measurement frameworks for human-centered ai and human-ai interaction: a systematic review",
-      "featured": false,
-      "award": "",
-      "sort_priority": 999,
-      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:MXK_kJrjxJIC",
-      "source_title": "Design Principles and Measurement Frameworks for Human-Centered AI and Human-AI Interaction: A Systematic Review",
-      "source_authors": "X Wang, C Lo, WH Lo, M Wang, G Huang",
-      "source_venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting … , 0"
-    },
-    {
       "slug": "multimodal-takeover-requests-for-drivers-with-hearing-loss-implications-for-ai-enabled-communication-in-automated-vehicles",
       "scholar_id": "_FxGoFyzp5QC",
       "title": "Multimodal Takeover Requests for Drivers with Hearing Loss: Implications for AI-Enabled Communication in Automated Vehicles",
@@ -887,6 +857,36 @@
       "source_title": "Multimodal Takeover Requests for Drivers with Hearing Loss: Implications for AI-Enabled Communication in Automated Vehicles",
       "source_authors": "A Chu, WH Lo, G Huang",
       "source_venue_line": "arXiv preprint arXiv:2608.30013 , 2026"
+    },
+    {
+      "slug": "toward-evidence-based-human-centered-ai-and-human-ai-interaction-a-cross-domain-systematic-review",
+      "scholar_id": "kNdYIx-mwKoC",
+      "title": "Toward Evidence-Based Human-Centered AI and Human-AI Interaction: A Cross-Domain Systematic Review",
+      "authors": "Wang, X., Lo, C., Lo, W. H., Wang, M., & Huang, G.",
+      "authors_html": "Wang, X., Lo, C., <strong>Lo, W. H.</strong>, Wang, M., &amp; Huang, G.",
+      "venue": "PsyArXiv",
+      "venue_line": "PsyArXiv · Posted October 23, 2026",
+      "citation_details": "Posted October 23, 2026",
+      "year": 2026,
+      "citations": 0,
+      "category": "preprint",
+      "summary_html": "",
+      "tags": [],
+      "links": [
+        {
+          "label": "DOI",
+          "href": "https://doi.org/10.31234/osf.io/j9cha_v1"
+        }
+      ],
+      "visual": null,
+      "visual_alt": "Visual preview for toward evidence-based human-centered ai and human-ai interaction: a cross-domain systematic review",
+      "featured": false,
+      "award": "",
+      "sort_priority": 2,
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:kNdYIx-mwKoC",
+      "source_title": "Toward Evidence-Based Human-Centered AI and Human-AI Interaction: A Cross-Domain Systematic Review",
+      "source_authors": "X Wang, C Lo, WH Lo, M Wang, G Huang",
+      "source_venue_line": "OSF , 0"
     },
     {
       "slug": "beyond-levels-of-driving-automation-a-triadic-framework-of-human-ai-collaboration-in-on-road-mobility",
