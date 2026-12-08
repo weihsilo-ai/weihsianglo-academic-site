@@ -127,6 +127,25 @@ class PublicationsPipelineTests(unittest.TestCase):
         self.assertEqual(merged["publications"][0]["accepted_date"], "2026-10-27")
         self.assertIn("DOI: TBD", merged["publications"][0]["citation_details"])
 
+    def test_indexed_preprint_keeps_accepted_journal_citation(self):
+        preprint = {
+            "slug": "accepted-paper", "title": "Accepted Paper", "authors": "A. Author",
+            "venue_line": "arXiv preprint · 2026", "year": 2026, "citations": 2,
+        }
+        journal = {
+            "slug": "accepted-paper", "title": "Accepted Paper", "venue": "Test Journal",
+            "venue_line": "Test Journal · In press", "year": None, "status": "accepted",
+            "category": "journal", "citation_details": "Expected publication January 30, 2027",
+        }
+        merged = MODULE.merge_publications([preprint], {"manual_publications": [journal]}, "test")
+        entry, = merged["publications"]
+        self.assertIsNone(entry["year"])
+        self.assertEqual(entry["venue"], journal["venue"])
+        self.assertEqual(entry["venue_line"], journal["venue_line"])
+        self.assertEqual(entry["citation_details"], journal["citation_details"])
+        self.assertEqual(entry["source_venue_line"], preprint["venue_line"])
+        self.assertEqual(entry["citations"], 2)
+
     def test_indexed_paper_replaces_manual_entry_without_duplicate(self):
         indexed = {
             "slug": "accepted-paper", "title": "Accepted Paper", "authors": "A. Author",

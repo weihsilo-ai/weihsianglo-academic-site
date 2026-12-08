@@ -535,12 +535,20 @@ def merge_publications(
     timestamp_fields = make_timestamp_fields(today)
     current_by_slug = current_publications_by_slug()
     override_items = overrides.get("items", {})
+    accepted_journals = {
+        item["slug"]: item for item in overrides.get("manual_publications", [])
+        if item.get("category") == "journal" and item.get("status") == "accepted"
+    }
     merged_publications: list[dict[str, Any]] = []
 
     for publication in raw_publications:
         slug = publication["slug"]
         override = override_items.get(slug, {})
         current = current_by_slug.get(slug, {})
+        if slug in accepted_journals and infer_category("", publication.get("venue_line", "")) == "preprint":
+            # Scholar may index a preprint before it indexes the accepted journal article.
+            override = {**accepted_journals[slug], **override}
+        year = override.get("year", publication.get("year") or current.get("year") or 0)
         venue_line = override.get("venue_line") or publication.get("venue_line") or current.get("venue_line", "")
         merged = {
             "slug": slug,
@@ -551,7 +559,7 @@ def merge_publications(
             "venue": override.get("venue") or current.get("venue") or derive_venue(venue_line),
             "venue_line": venue_line,
             "citation_details": override.get("citation_details") or current.get("citation_details", ""),
-            "year": int(override.get("year") or publication.get("year") or current.get("year") or 0),
+            "year": int(year) if year is not None else None,
             "citations": int(publication.get("citations", current.get("citations", 0)) or 0),
             "category": override.get("category") or current.get("category") or infer_category(publication["title"], venue_line),
             "summary_html": override.get("summary_html") or current.get("summary_html", ""),
