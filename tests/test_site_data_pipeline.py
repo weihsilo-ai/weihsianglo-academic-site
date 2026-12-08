@@ -393,7 +393,7 @@ class SiteDataPipelineTests(unittest.TestCase):
         self.assertIn('class="publication-detail"', document)
         self.assertIn("publication.citation_details", client_script)
         self.assertNotIn('"year": 0', (root / "data" / "publications.json").read_text(encoding="utf-8"))
-        self.assertIn("CV updated November 2026", document)
+        self.assertIn("CV updated December 2026", document)
         self.assertIn('"https://orcid.org/0009-0005-5328-382X"', document)
 
     def test_production_navigation_uses_requested_order(self):
