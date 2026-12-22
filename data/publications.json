@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T14:00:07.336206+00:00",
-  "generated_at_label": "Dec. 21, 2026",
+  "generated_at": "2026-12-22T14:00:07.348759+00:00",
+  "generated_at_label": "Dec. 22, 2026",
   "source": {
     "mode": "scholar-sync",
     "label": "Google Scholar indexed works",
     "url": "https://scholar.google.com/citations?user=4Nh9FfoAAAAJ&hl=en",
-    "citations": 100,
+    "citations": 101,
     "publications": 28,
     "manual_publications": 0,
     "metrics": {
@@ -21,12 +21,12 @@
         },
         {
           "year": 2026,
-          "citations": 68
+          "citations": 69
         }
       ],
       "citations": {
-        "all": 100,
-        "since": 100
+        "all": 101,
+        "since": 101
       },
       "h_index": {
         "all": 6,
@@ -37,8 +37,8 @@
         "since": 4
       }
     },
-    "last_successful_sync_at": "2026-12-21T14:00:07.336206+00:00",
-    "last_successful_sync_label": "Dec. 21, 2026",
+    "last_successful_sync_at": "2026-12-22T14:00:07.348759+00:00",
+    "last_successful_sync_label": "Dec. 22, 2026",
     "last_successful_sync_mode": "scholar-sync"
   },
   "counts": {
@@ -245,7 +245,7 @@
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=4Nh9FfoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=4Nh9FfoAAAAJ:ufrVoPGSRksC",
       "source_title": "What Drivers Know and Think They Know During Takeover: Effects of Spatial Risk, Temporal Risk, and NDRT on Situation Awareness",
       "source_authors": "WH Lo, J Ye, M Wang",
-      "source_venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting … , 2026"
+      "source_venue_line": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting 70 (1 … , 2026"
     },
     {
       "slug": "connecting-automotive-hmi-research-and-practice-a-workshop-on-exploring-effective-academia-industry-collaboration",
@@ -605,7 +605,7 @@
       "venue_line": "2025 IEEE Conference on Artificial Intelligence (CAI) · 2025 · pp. 1568-1577",
       "citation_details": "pp. 1568-1577",
       "year": 2025,
-      "citations": 18,
+      "citations": 19,
       "category": "conference",
       "summary_html": "Frames multi-level autonomous mobility through a triadic human-AI collaboration model.",
       "tags": [
