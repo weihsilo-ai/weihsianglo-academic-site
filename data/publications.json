@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T14:00:07.104179+00:00",
-  "generated_at_label": "Dec. 24, 2026",
+  "generated_at": "2026-12-25T14:00:18.134895+00:00",
+  "generated_at_label": "Dec. 25, 2026",
   "source": {
     "mode": "scholar-sync",
     "label": "Google Scholar indexed works",
     "url": "https://scholar.google.com/citations?user=4Nh9FfoAAAAJ&hl=en",
-    "citations": 101,
+    "citations": 102,
     "publications": 28,
     "manual_publications": 0,
     "metrics": {
@@ -21,12 +21,12 @@
         },
         {
           "year": 2026,
-          "citations": 69
+          "citations": 70
         }
       ],
       "citations": {
-        "all": 101,
-        "since": 101
+        "all": 102,
+        "since": 102
       },
       "h_index": {
         "all": 6,
@@ -37,8 +37,8 @@
         "since": 4
       }
     },
-    "last_successful_sync_at": "2026-12-24T14:00:07.104179+00:00",
-    "last_successful_sync_label": "Dec. 24, 2026",
+    "last_successful_sync_at": "2026-12-25T14:00:18.134895+00:00",
+    "last_successful_sync_label": "Dec. 25, 2026",
     "last_successful_sync_mode": "scholar-sync"
   },
   "counts": {
@@ -149,7 +149,7 @@
       "venue_line": "Accident Analysis & Prevention · 2025 · Vol. 220 · Article 108093",
       "citation_details": "Vol. 220 · Article 108093",
       "year": 2025,
-      "citations": 21,
+      "citations": 22,
       "category": "journal",
       "summary_html": "Examines how <span class=\"mark mark-pink\">age</span>, <span class=\"mark mark-purple\">vibration pattern type</span>, and <span class=\"mark mark-gold\">urgency</span> affect directional vibrotactile takeover requests delivered through a wrist-worn device in automated driving.",
       "tags": [
